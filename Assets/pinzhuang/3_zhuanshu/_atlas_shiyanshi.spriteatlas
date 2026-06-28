@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: _atlas_shiyanshi
+  serializedVersion: 2
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 3
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      webStreaming: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 4096
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 3
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 47
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 3
+      m_BuildTarget: iPhone
+      m_MaxTextureSize: 4096
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 270064c5e8a892843879edf6444db663, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 7e1b49f02cdde46498cd9a75dac712c6: 21300000
+    - 262fc4014ce0bc34eafe1ce84592bd68: 21300000
+    - f795e591d17f9cb438f80200343496f8: 21300000
+    - 1811eeb1031631a48bae13b53e0d504b: 21300000
+    - a12b9733caa66504f9af71f660893351: 21300000
+    - ce36674333591f84fbf42e38cf8e6511: 21300000
+    - a823184388d9b654aa3b6c638fd623d2: 21300000
+    - 066c7e4331d1c814383daaaf85f46d22: 21300000
+    - e92366e34be22974bb38cbb0c6c3ce35: 21300000
+    - 322532e4e41f300469166bb894a25266: 21300000
+    - f034f886e7a95ab4cb9ec2e567bfc819: 21300000
+    - 0a13fb86b80d1ab41b31a7fe14355adc: 21300000
+    - 58539cb6104f0634f9d67abf4ed678a6: 21300000
+    - 8e761ad6814e8984abd90196326c6212: 21300000
+    - 46ebfd670bdf56842b294c65d3709e91: 21300000
+    - 901488e82b14b0148b7a3c7b72d05478: 21300000
+    - 2820bad948d4b7e41a9f47586e8c7ad7: 21300000
+    - 36c5c6ac60603a14892be6d180700dfc: 21300000
+    - 306381ec0a61c6a43b39f56ccba1f252: 21300000
+    - bc128dedac85907428c35b0ed1ebd615: 21300000
+    - faab264f41c77d74b9d1ae26993103d3: 21300000
+    - 08598a4f96a5bd448beaa7a0fd37e67d: 21300000
+    - 45c0db8ffcfd12d4986986555834bf63: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 7e1b49f02cdde46498cd9a75dac712c6, type: 3}
+  - {fileID: 21300000, guid: 262fc4014ce0bc34eafe1ce84592bd68, type: 3}
+  - {fileID: 21300000, guid: f795e591d17f9cb438f80200343496f8, type: 3}
+  - {fileID: 21300000, guid: 1811eeb1031631a48bae13b53e0d504b, type: 3}
+  - {fileID: 21300000, guid: a12b9733caa66504f9af71f660893351, type: 3}
+  - {fileID: 21300000, guid: ce36674333591f84fbf42e38cf8e6511, type: 3}
+  - {fileID: 21300000, guid: a823184388d9b654aa3b6c638fd623d2, type: 3}
+  - {fileID: 21300000, guid: 066c7e4331d1c814383daaaf85f46d22, type: 3}
+  - {fileID: 21300000, guid: e92366e34be22974bb38cbb0c6c3ce35, type: 3}
+  - {fileID: 21300000, guid: 322532e4e41f300469166bb894a25266, type: 3}
+  - {fileID: 21300000, guid: f034f886e7a95ab4cb9ec2e567bfc819, type: 3}
+  - {fileID: 21300000, guid: 0a13fb86b80d1ab41b31a7fe14355adc, type: 3}
+  - {fileID: 21300000, guid: 58539cb6104f0634f9d67abf4ed678a6, type: 3}
+  - {fileID: 21300000, guid: 8e761ad6814e8984abd90196326c6212, type: 3}
+  - {fileID: 21300000, guid: 46ebfd670bdf56842b294c65d3709e91, type: 3}
+  - {fileID: 21300000, guid: 901488e82b14b0148b7a3c7b72d05478, type: 3}
+  - {fileID: 21300000, guid: 2820bad948d4b7e41a9f47586e8c7ad7, type: 3}
+  - {fileID: 21300000, guid: 36c5c6ac60603a14892be6d180700dfc, type: 3}
+  - {fileID: 21300000, guid: 306381ec0a61c6a43b39f56ccba1f252, type: 3}
+  - {fileID: 21300000, guid: bc128dedac85907428c35b0ed1ebd615, type: 3}
+  - {fileID: 21300000, guid: faab264f41c77d74b9d1ae26993103d3, type: 3}
+  - {fileID: 21300000, guid: 08598a4f96a5bd448beaa7a0fd37e67d, type: 3}
+  - {fileID: 21300000, guid: 45c0db8ffcfd12d4986986555834bf63, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - jiaju_shiyan_zhengqiguan
+  - jiaju_shiyanzhuo
+  - jiaju_shiyan_guanzi
+  - jiaju_shiyan_tuiche
+  - jiaju_shiyan_jilubiao
+  - jiaju_shiyan_diannao
+  - jiaju_shiyan_shiguanzuo_dao
+  - jiaju_shiyan_tiaokong
+  - jiaju_shiyan_peiyangmin
+  - jiaju_shiyan_shiguan_1
+  - jiaju_shiyan_dengzi
+  - jiaju_shiyan_zhenji
+  - jiaju_shiyan_qimin_3
+  - jiaju_shiyan_qimin_2
+  - jiaju_shiyan_shiguanzuo
+  - jiaju_shiyan_maikefeng
+  - jiaju_shiyan_zhuo
+  - jiaju_shiyan_zhuo_wan
+  - jianzhu_qiang_gaokeji_waiwei
+  - jiaju_shiyan_qimin_1
+  - jiaju_shiyan_cheng
+  - jiaju_shiyan_shiguan_2
+  - jiaju_shiyan_tuopan
+  m_RenderDataMap: {}
+  m_Tag: _atlas_shiyanshi
+  m_IsVariant: 0
+  m_IsPlaceholder: 0

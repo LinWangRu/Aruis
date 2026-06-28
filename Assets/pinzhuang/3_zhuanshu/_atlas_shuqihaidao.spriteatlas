@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: _atlas_shuqihaidao
+  serializedVersion: 2
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 3
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      webStreaming: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 4096
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 3
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 47
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 3
+      m_BuildTarget: iPhone
+      m_MaxTextureSize: 4096
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 5f9e15270e311824bbde3a68f87d9a17, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 2cf52933c70b22548a4e47bcf392646d: 21300000
+    - d92fc3b317021e9418388764b655933c: 21300000
+    - 27c78d363e4fa5048a838a191ff5a24d: 21300000
+    - af721e47bc547ac41b79282041296418: 21300000
+    - 51848577043fe6a4eac007c894676b9a: 21300000
+    - b68bae9714e1c234bb5d466f64558c79: 21300000
+    - 9141900ac2ba25c4f92ebc985c64dc70: 21300000
+    - 7f8ed8da30e9f0c45926ac406247a977: 21300000
+    - 1b83f19b5b5a9cd43ac9ded0a1e7b144: 21300000
+    - 22081b0dcb3835b48b45ae065cd82879: 21300000
+    - 222aa7be731a6fa408eaacde5f455e88: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 2cf52933c70b22548a4e47bcf392646d, type: 3}
+  - {fileID: 21300000, guid: d92fc3b317021e9418388764b655933c, type: 3}
+  - {fileID: 21300000, guid: 27c78d363e4fa5048a838a191ff5a24d, type: 3}
+  - {fileID: 21300000, guid: af721e47bc547ac41b79282041296418, type: 3}
+  - {fileID: 21300000, guid: 51848577043fe6a4eac007c894676b9a, type: 3}
+  - {fileID: 21300000, guid: b68bae9714e1c234bb5d466f64558c79, type: 3}
+  - {fileID: 21300000, guid: 9141900ac2ba25c4f92ebc985c64dc70, type: 3}
+  - {fileID: 21300000, guid: 7f8ed8da30e9f0c45926ac406247a977, type: 3}
+  - {fileID: 21300000, guid: 1b83f19b5b5a9cd43ac9ded0a1e7b144, type: 3}
+  - {fileID: 21300000, guid: 22081b0dcb3835b48b45ae065cd82879, type: 3}
+  - {fileID: 21300000, guid: 222aa7be731a6fa408eaacde5f455e88, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - baifang_shuiqiang
+  - baifang_zheyangsan_lanse
+  - baifang_beike
+  - baifang_yinliao_lanse
+  - baifang_chonglangban
+  - baifang_xiuxianshatantangyi
+  - baifang_lansehaixing
+  - baifang_shatanditan
+  - baifang_yeshuyezi
+  - baifang_shatanshouyinji
+  - baifang_jiangnashengridangao
+  m_RenderDataMap: {}
+  m_Tag: _atlas_shuqihaidao
+  m_IsVariant: 0
+  m_IsPlaceholder: 0

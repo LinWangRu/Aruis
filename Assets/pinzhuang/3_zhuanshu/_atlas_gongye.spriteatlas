@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: _atlas_gongye
+  serializedVersion: 2
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 3
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      webStreaming: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 4096
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 3
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 47
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 3
+      m_BuildTarget: iPhone
+      m_MaxTextureSize: 4096
+      m_MaxPlaceholderSize: 32
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 4475107252502234ea385fe21ebc7abd, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - e65c7050564895443a5e58ca4fee22ff: 21300000
+    - 7e31bfa0056df184ab6bf75dd7a1c7f9: 21300000
+    - 2d9be971f74765d4fb57d0b4a4a1bc20: 21300000
+    - f5eeb7b334d7e5c4d9ee937e935d73a0: 21300000
+    - be6719b606199f2479cc20b0cb315546: 21300000
+    - 644efde772ffcb042bf697fb4587744f: 21300000
+    - de4bc7a8d94c97844a124d8ed68556f7: 21300000
+    - f528d4c926437814c98a74998a4cad7f: 21300000
+    - e40ce5dad31d89e48848033e23818a5f: 21300000
+    - 45c4d80ba4d04504dbdf9dbb9e07d37f: 21300000
+    - 5d6d6b9bf4369c94d9014b99d02b950b: 21300000
+    - bf27afecf2090c8409db706c27c5e507: 21300000
+    - ddbf911d4f9ac4148950a08c9b70cc6a: 21300000
+    - 354b469d53e55614d84d0a95c7ed287f: 21300000
+    - 009129ceaa52dad49b0f8c351f1332fe: 21300000
+    - 445a6dee02abcc342b329b6e2503d8d7: 21300000
+    - acd906fe1c642bb468e74bee630b7740: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: e65c7050564895443a5e58ca4fee22ff, type: 3}
+  - {fileID: 21300000, guid: 7e31bfa0056df184ab6bf75dd7a1c7f9, type: 3}
+  - {fileID: 21300000, guid: 2d9be971f74765d4fb57d0b4a4a1bc20, type: 3}
+  - {fileID: 21300000, guid: f5eeb7b334d7e5c4d9ee937e935d73a0, type: 3}
+  - {fileID: 21300000, guid: be6719b606199f2479cc20b0cb315546, type: 3}
+  - {fileID: 21300000, guid: 644efde772ffcb042bf697fb4587744f, type: 3}
+  - {fileID: 21300000, guid: de4bc7a8d94c97844a124d8ed68556f7, type: 3}
+  - {fileID: 21300000, guid: f528d4c926437814c98a74998a4cad7f, type: 3}
+  - {fileID: 21300000, guid: e40ce5dad31d89e48848033e23818a5f, type: 3}
+  - {fileID: 21300000, guid: 45c4d80ba4d04504dbdf9dbb9e07d37f, type: 3}
+  - {fileID: 21300000, guid: 5d6d6b9bf4369c94d9014b99d02b950b, type: 3}
+  - {fileID: 21300000, guid: bf27afecf2090c8409db706c27c5e507, type: 3}
+  - {fileID: 21300000, guid: ddbf911d4f9ac4148950a08c9b70cc6a, type: 3}
+  - {fileID: 21300000, guid: 354b469d53e55614d84d0a95c7ed287f, type: 3}
+  - {fileID: 21300000, guid: 009129ceaa52dad49b0f8c351f1332fe, type: 3}
+  - {fileID: 21300000, guid: 445a6dee02abcc342b329b6e2503d8d7, type: 3}
+  - {fileID: 21300000, guid: acd906fe1c642bb468e74bee630b7740, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - jianzhu_gongchang_qiguan_guan
+  - jianzhu_qilun_zujian
+  - jianzhu_guandao_biao
+  - jianzhu_guandao_dao
+  - zhawu_gongchang_gangjin
+  - jianzhu_fadianji
+  - jianzhu_meidui
+  - jianzhu_meidui_suimeiji
+  - jianzhu_guandao_santou
+  - jianzhu_guandao_ce
+  - jianzhu_gongchang_lianganglulunzi
+  - jianzhu_guandao_kaiguan
+  - jianzhu_guandao_wan
+  - jianzhu_guandao_jinggai
+  - jianzhu_fadianji_zhou
+  - jianzhu_qilun_jishen
+  - jianzhu_gongchang_qiguan_tou
+  m_RenderDataMap: {}
+  m_Tag: _atlas_gongye
+  m_IsVariant: 0
+  m_IsPlaceholder: 0

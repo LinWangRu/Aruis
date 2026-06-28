@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2771667265480195530
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4059970810149114110, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4059970810149114110, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 11280
+      objectReference: {fileID: 0}
+    - target: {fileID: 4059970810149114110, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayerID
+      value: 738357307
+      objectReference: {fileID: 0}
+    - target: {fileID: 4474266549269934655, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4474266549269934655, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 11279
+      objectReference: {fileID: 0}
+    - target: {fileID: 4474266549269934655, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayerID
+      value: 738357307
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771725616457549169, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815059113897313807, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815059113897313807, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 11278
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815059113897313807, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayerID
+      value: 738357307
+      objectReference: {fileID: 0}
+    - target: {fileID: 6541586803824818455, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6541586803824818455, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 11281
+      objectReference: {fileID: 0}
+    - target: {fileID: 6541586803824818455, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayerID
+      value: 738357307
+      objectReference: {fileID: 0}
+    - target: {fileID: 6939844747314753666, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6939844747314753666, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 11277
+      objectReference: {fileID: 0}
+    - target: {fileID: 6939844747314753666, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_SortingLayerID
+      value: 738357307
+      objectReference: {fileID: 0}
+    - target: {fileID: 7922447771951190396, guid: 600a943a7772c2841a5ede532bd833cc,
+        type: 3}
+      propertyPath: m_Name
+      value: chuxu2 Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 600a943a7772c2841a5ede532bd833cc, type: 3}
+--- !u!1 &5441686418541391030 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7922447771951190396, guid: 600a943a7772c2841a5ede532bd833cc,
+    type: 3}
+  m_PrefabInstance: {fileID: 2771667265480195530}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &784013765488080462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5441686418541391030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f56d90e4bd3eb664f95124c42689b611, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_fMinSpeed: 0.3
+  m_fMaxSpeed: 0.5
+  m_fMinNormalize: 0
+  m_fMaxNormalize: 1

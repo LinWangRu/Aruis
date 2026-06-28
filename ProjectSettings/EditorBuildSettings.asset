@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.scene
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/XupingPark_Outdoor.scene
+    guid: 4a6ecd9118c3c5c4185357c36ebee1b0
+  - enabled: 1
+    path: Assets/Scenes/XupingPark_HouseBL.scene
+    guid: ea7c76edcf255ec43887634911cc71fd
+  - enabled: 1
+    path: Assets/Scenes/XupingPark_HouseBR.scene
+    guid: 614dc8f1eb84e15459d1199710caa1aa
+  - enabled: 1
+    path: Assets/Scenes/XupingPark_HouseTR.scene
+    guid: 68511620f693f3d47b9bfaacff4d0129
+  - enabled: 1
+    path: Assets/Scenes/XupingPark_GuardRoom.scene
+    guid: 4138ed419828f48448cb6946851fb30b
+  m_BuildProfiles: []
+  m_configObjects: {}
+  m_SlimFeaturesWeixinMiniGame:
+    ACLDecompression: 0
+    AllocateOverhead: 1
+    DecompressASTC: 0
+    DecompressDXT: 0
+    DecompressETC: 1
+    FreeTypeSfntPng: 1
+    LightProbe: 2
+    RootMotion: 0
+    UseStringInternPool: 2
